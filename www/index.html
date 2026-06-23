@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="Content-Security-Policy" content="default-src 'self' data: https://ssl.gstatic.com 'unsafe-eval'; style-src 'self' 'unsafe-inline'; media-src *; img-src 'self' data: content:;">
+        <meta name="format-detection" content="telephone=no">
+        <meta name="msapplication-tap-highlight" content="no">
+        <meta name="viewport" content="initial-scale=1, width=device-width, viewport-fit=cover">
+        <meta name="color-scheme" content="light dark">
+        <link rel="stylesheet" href="css/index.css">
+        <title>Suhu HP & Notifikasi</title>
+    </head>
+    <body>
+        <div class="dashboard-container">
+            <div class="dashboard-card">
+                <h1 class="app-title">Pemantau Suhu HP</h1>
+                
+                <!-- Temperature Gauge -->
+                <div class="temp-gauge-outer">
+                    <div class="temp-gauge-inner state-normal" id="temp-gauge">
+                        <div>
+                            <span class="temp-value" id="temp-value">--</span>
+                            <span class="temp-unit">°C</span>
+                        </div>
+                        <span class="temp-status" id="temp-status">Membaca...</span>
+                    </div>
+                </div>
+
+                <!-- Service Status Panel -->
+                <div class="service-panel">
+                    <div class="service-header">
+                        <span class="service-title">Layanan Notifikasi</span>
+                        <span class="service-badge" id="service-badge">
+                            <span class="badge-dot"></span>
+                            <span id="service-badge-text">Nonaktif</span>
+                        </span>
+                    </div>
+                    <p class="service-desc">
+                        Aktifkan agar suhu HP selalu muncul dan terupdate secara real-time di bilah notifikasi atas HP-mu.
+                    </p>
+                </div>
+
+                <!-- Toggle Button -->
+                <button class="control-btn btn-start" id="btn-toggle-service">
+                    Aktifkan Notifikasi
+                </button>
+
+                <!-- Cordova Status Indicator -->
+                <div class="status-info" id="deviceready">
+                    <span class="status-dot"></span>
+                    <span id="cordova-status-text">Menghubungkan ke Sistem...</span>
+                </div>
+            </div>
+        </div>
+        <script src="cordova.js"></script>
+        <script src="js/index.js"></script>
+    </body>
+</html>

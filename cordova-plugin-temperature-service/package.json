@@ -1,0 +1,17 @@
+{
+  "name": "cordova-plugin-temperature-service",
+  "version": "1.0.0",
+  "description": "Cordova Battery Temperature Service Plugin",
+  "cordova": {
+    "id": "cordova-plugin-temperature-service",
+    "platforms": [
+      "android"
+    ]
+  },
+  "keywords": [
+    "ecosystem:cordova",
+    "cordova-android"
+  ],
+  "author": "Antigravity",
+  "license": "Apache-2.0"
+}
